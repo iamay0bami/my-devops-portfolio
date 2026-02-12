@@ -65,7 +65,7 @@ export function Contact() {
           </h2>
           
           <p className="text-lg text-slate-600 dark:text-slate-300 text-center mb-12 max-w-2xl mx-auto">
-            I'm always open to discussing new opportunities, collaborations, or just connecting with fellow DevOps enthusiasts.
+            I&apos;m always open to discussing new opportunities, collaborations, or just connecting with fellow DevOps enthusiasts.
           </p>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
