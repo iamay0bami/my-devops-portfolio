@@ -1,0 +1,38 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(148, 163, 184, 0.2)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  
+  <!-- Accent Line -->
+  <rect x="0" y="0" width="8" height="630" fill="#14b8a6"/>
+  
+  <!-- Content -->
+  <text x="100" y="250" font-family="monospace" font-size="28" fill="#14b8a6">$ whoami</text>
+  <text x="100" y="320" font-family="sans-serif" font-size="72" font-weight="bold" fill="#ffffff">Ayobami Agboola</text>
+  <text x="100" y="380" font-family="sans-serif" font-size="42" fill="#cbd5e1">DevOps Engineer</text>
+  <text x="100" y="450" font-family="sans-serif" font-size="28" fill="#94a3b8">Kubernetes • Terraform • GitOps • Azure</text>
+  
+  <!-- Pipeline Flow -->
+  <g transform="translate(100, 520)">
+    <rect x="0" y="0" width="80" height="40" fill="none" stroke="#14b8a6" stroke-width="2" rx="4"/>
+    <text x="40" y="26" font-family="monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">Code</text>
+    
+    <line x1="85" y1="20" x2="115" y2="20" stroke="#14b8a6" stroke-width="2" stroke-dasharray="4,4"/>
+    <polygon points="115,15 125,20 115,25" fill="#14b8a6"/>
+    
+    <rect x="130" y="0" width="80" height="40" fill="none" stroke="#14b8a6" stroke-width="2" rx="4"/>
+    <text x="170" y="26" font-family="monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">Build</text>
+    
+    <line x1="215" y1="20" x2="245" y2="20" stroke="#14b8a6" stroke-width="2" stroke-dasharray="4,4"/>
+    <polygon points="245,15 255,20 245,25" fill="#14b8a6"/>
+    
+    <rect x="260" y="0" width="80" height="40" fill="none" stroke="#14b8a6" stroke-width="2" rx="4"/>
+    <text x="300" y="26" font-family="monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">Deploy</text>
+  </g>
+</svg>
