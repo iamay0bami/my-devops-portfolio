@@ -1,0 +1,33 @@
+
+> devops-portfolio@1.0.0 build
+> next build
+
+  ▲ Next.js 14.2.3
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/6) ...
+   Generating static pages (1/6) 
+   Generating static pages (2/6) 
+   Generating static pages (4/6) 
+ ✓ Generating static pages (6/6)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    18.6 kB         154 kB
+├ ○ /_not-found                          871 B          87.9 kB
+├ ○ /blog                                2.27 kB         128 kB
+├ ƒ /blog/[slug]                         6.96 kB        93.9 kB
+└ ○ /sitemap.xml                         0 B                0 B
++ First Load JS shared by all            87 kB
+  ├ chunks/23-21cf54581c5c5411.js        31.5 kB
+  ├ chunks/fd9d1056-a7223fb5cd24b6ec.js  53.6 kB
+  └ other shared chunks (total)          1.89 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
